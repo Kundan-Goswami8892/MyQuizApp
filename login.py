@@ -108,10 +108,6 @@ def LogInAdmin(drive = 'E:'):
         print("   \t| | Data fetched successfully...")
         time.sleep(0.2)
     print("   \t| | Uploading your ID...")
-    #print(data)
-    q = "INSERT INTO admin_cadantial(username,passwd,sign_up_date,sign_up_time) VALUES('"+data[1]+"','"+data[2]+"','"+tk.getDate+"','"+tk.getTime+"');"
-    conn.exe(q)
-    print("   \t| | Upload complete...!")
     data.append(cur)
     return data
 

@@ -27,11 +27,11 @@ def addQuizes(drive = 'E:'):
     except:
         f = open(drive+"\\MyQuizApp\\QUIZER\\quiz.dat",'wb')
     i = getIndex(drive)
-    c = input("   \t| | Enter new Quiz? <y/n>\n->")
+    c = input("   \t| | Enter new Quiz? <y/n>\n   \t| | ->")
     quiz,op1,op2,op3,op4,c_op = '','','','','',0
     while c[0] in 'yY':
         while not quiz:
-            quiz = input("   \t| | Enter your quiz: ")
+            quiz = input(i,"  \t| | Enter your quiz: ")
         while not op1:
             op1 = input("   \t| | option 1: ")
         while not op2:
@@ -47,11 +47,11 @@ def addQuizes(drive = 'E:'):
         pickle.dump(data,f)
         quiz,op1,op2,op3,op4,c_op = '','','','','',0
         i+=1
-        c = input("   \t| | Enter next Quiz? <y/n>\n->")
+        c = input("   \t| | Enter next Quiz? <y/n>\n   \t| | ->")
     f.close()
-    print("===============================")
-    print("==QUIZZES HAVE BEEN SUBMITTED==")
-    print("===============================")
+    print("   \t| | ===============================")
+    print("   \t| | ==QUIZZES HAVE BEEN SUBMITTED==")
+    print("   \t| | ===============================")
 def getIndex(drive = 'E:'):
     data = []
     with open(drive+"\\MyQuizApp\\QUIZER\\quiz.dat",'rb') as f:
