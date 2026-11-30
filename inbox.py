@@ -83,10 +83,10 @@ def getInbox():
         if not flag_Recreate_indox_dat:
             f = open("E:\\MyQuizApp\\QUIZER\\inbox\\inbox.dat")
             return f
-        return "nidx"           # 'nidx' means 'no index'
+        return "nidx"
     except:
         print("error in inbox.py, line 60")
-        return "err"            # this means error.
+        return "err"
 def getInboxData():
     try:
         if not flag_Recreate_indox_dat:
